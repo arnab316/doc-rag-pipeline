@@ -1,7 +1,8 @@
 import { Module } from '@nestjs/common';
-import { VectorStoreService } from './vector-store.service';
+import {PineconeService} from './pinecone-service';
 
 @Module({
-  providers: [VectorStoreService]
+  providers: [PineconeService],
+  exports: [PineconeService],
 })
 export class VectorStoreModule {}
